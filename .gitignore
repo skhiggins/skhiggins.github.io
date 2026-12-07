@@ -11,3 +11,4 @@ scratch/*
 cv/additional_grants.txt
 
 .claude/*
+!.claude/settings.json
