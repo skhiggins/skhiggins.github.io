@@ -10,5 +10,4 @@ scratch/*
 
 cv/additional_grants.txt
 
-.claude/memory/
-.claude/settings.local.json
+.claude/*
