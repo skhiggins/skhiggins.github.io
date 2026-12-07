@@ -14,7 +14,7 @@ My research statement is available [here](/assets/pdf/Higgins_Professional_State
 [Paul Gertler](https://www.paulgertler.com/),
 and 
 [Paolina Medina](https://sites.google.com/site/paolinamedinapalma/)).
-_Journal of Financial Economics_ 187(January 2027): 104413.
+_Journal of Financial Economics_ 187: 104413, 2027.
 - <details><summary>Abstract</summary><p>Despite the promise of FinTech lending to expand credit access to populations without a formal credit history, FinTech lenders primarily lend to applicants with a formal credit history and rely on conventional credit bureau scores as an input to their algorithms. Using data from a large FinTech lender in Mexico, we show that alternative data from digital transactions through a delivery app are effective at predicting creditworthiness for borrowers with no credit history. Using account-by-month level data on revenues and costs, a machine learning model predicting profits generates similar profits as a model predicting default.</p></details>
 - <details><summary>Details and key findings</summary>
   <p><strong>Citation:</strong> Laura Chioda, Paul Gertler, Sean Higgins, and Paolina C. Medina. "FinTech Lending to Borrowers with No Credit History." <em>Journal of Financial Economics</em> 187 (January 2027): 104413.</p>
