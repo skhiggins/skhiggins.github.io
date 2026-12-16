@@ -79,6 +79,12 @@ plugins:
     - jekyll/scholar
     - jemoji
 
+# GitHub Pages turns any Markdown file without front matter into a page (and the
+# header then lists it in the navigation bar). Turn that off so that the files in
+# assets/md/ are served only as raw Markdown.
+optional_front_matter:
+  enabled: false
+
 # Jekyll-Scholar
 scholar:
 
