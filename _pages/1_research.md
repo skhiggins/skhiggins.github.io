@@ -28,6 +28,7 @@ _Journal of Financial Economics_ 187, 104413, 2027.
 - [Ungated PDF](/assets/pdf/ChiodaGertlerHigginsMedina_FinTechLendingToBorrowersWithNoCreditHistory.pdf) – [Online Appendix](https://ars.els-cdn.com/content/image/1-s2.0-S0304405X26001844-mmc1.pdf) – [full text (.md)](/assets/md/ChiodaGertlerHigginsMedina_FinTechLendingToBorrowersWithNoCreditHistory.md) – [replication package](https://data.mendeley.com/datasets/yjvpj8z67v/2)
 - Media coverage: 
 [Kellogg Insight](https://insight.kellogg.northwestern.edu/article/building-credit-at-your-doorstep); 
+[Yahoo Finance](https://finance.yahoo.com/small-business/articles/building-credit-doorstep-171200910.html); 
 [MIT Technology Review](https://www.technologyreview.com/s/614721/theres-an-easy-way-to-make-lending-fairer-for-women-trouble-is-its-illegal/); 
 [Financial Alliance for Women](https://financialallianceforwomen.org/news-events/gender-differentiated-credit-scoring-a-potential-game-changer-for-women/);
 [Center for Effective Global Action](https://medium.com/center-for-effective-global-action/algorithms-and-impact-early-cega-evidence-on-digital-credit-featured-at-the-assa-ef2d13c89d4d)
